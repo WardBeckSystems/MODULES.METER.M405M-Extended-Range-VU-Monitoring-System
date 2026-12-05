@@ -65,3 +65,11 @@ _KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the modu
 
 ---
 Archive: Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
+
+<!-- simulations: tools/sim_home.py -->
+## Simulations
+
+Run in the archive's device simulator (https://wardbecksystems.github.io/WBSps.ca/siumulation-index.html). Each plugin is `SIMULATION/<id>.js`, its art `SIMULATION/assets/`, its preview `SIMULATION/<id>.png`.
+
+- [M405M](https://wardbecksystems.github.io/WBSps.ca/siumulation.html?plugin=m405m) — `SIMULATION/m405m.js`
+<!-- /simulations -->
